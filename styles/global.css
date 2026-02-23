@@ -12,8 +12,13 @@
     --alabaster-50: rgb(230 235 224 / 50%);
 }
 
+html {
+    /*Roboto från Google Fonts*/
+    font-family: "Roboto"
+}
+
 body {
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
     height: 100%;
     min-height: 100vh;
     margin: 0;
