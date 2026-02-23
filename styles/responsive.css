@@ -1,0 +1,34 @@
+.container-image {
+    max-width: 600px;
+}
+
+main {
+    background-color: blue;
+}
+
+/* 
+
+Tumregel
+
+min-width = större än eller lika med
+
+max-width = mindre än eller lika med
+
+*/
+
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 1024px) {
+    main {
+        background-color: red;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    main {
+        background-color: green;
+    }
+}
