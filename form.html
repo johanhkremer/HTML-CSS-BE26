@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/global.css">
+    <title>Form</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav aria-label="Main menu" class="navbar">
+            <ul>
+                <li><a href="index.html">Start</a></li>
+                <li><a href="boxes-flex.html">Flex</a></li>
+                <li><a href="boxes-grid.html">Grid</a></li>
+                <li><a href="boxes-positions.html">Positions</a></li>
+                <li><a href="responsive.html">Responsive design</a></li>
+                <li><a href="/bootstrap.html">Bootstrap</a></li>
+                <li><a href="/form.html">Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form action="https://postman-echo.com/get" method="get" class="card ash-gray">
+            <fieldset>
+                <legend>Personuppgifter</legend>
+                <label for="fname">Förnamn:</label><br>
+                <input type="text" id="fname" name="fname" required><br>
+                <label for="lname">Efternamn:</label><br>
+                <input type="text" id="lname" name="lname" required><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Välj ditt favoritspråk</legend>
+                <input type="radio" id="html" name="fav-lang" value="html">HTML</input>
+                <input type="radio" id="css" name="fav-lang" value="css">CSS</input>
+                <input type="radio" id="js" name="fav-lang" value="js">Javascript</input>
+            </fieldset><br>
+
+            <input type="submit" value="Skicka" formtarget="_blank">
+        </form>
+    </main>
+
+    <footer>
+        <p>Layout Land 2025</p>
+    </footer>
+</body>
+
+</html>

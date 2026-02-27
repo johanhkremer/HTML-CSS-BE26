@@ -2,6 +2,9 @@
     --bittersweet: rgb(237, 106, 90);
     --bittersweet-50: rgb(237 106 90 / 50%);
     --bittersweet-25: rgb(237 106 90 / 25%);
+    --lemon-chiffon: rgb(244, 241, 187);
+    --lemon-chiffon-50: rgb(244 241 187 / 50%);
+    --lemon-chiffon-25: rgb(244 241 187 / 25%);
     --ash-gray: rgb(155, 193, 188);
     --ash-gray-50: rgb(155 193 188 / 50%);
     --ash-gray-25: rgb(155 193 188 / 25%);
@@ -30,9 +33,10 @@ main {
     flex: 1;
     padding-left: 32px;
     padding-right: 32px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: var(--alabaster);
 }
-
-.header {}
 
 nav {
     background-color: var(--verdigris);
@@ -48,10 +52,36 @@ nav ul {
 nav a {
     text-decoration: none;
     color: var(--alabaster);
+    font-size: larger;
 }
 
 nav a:hover {
     color: var(--bittersweet);
+}
+
+.card {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.ash-gray {
+    background-color: var(--ash-gray-25);
+    border: 2px solid var(--ash-gray);
+}
+
+.bittersweet {
+    background-color: var(--bittersweet-25);
+    border: 2px solid var(--bittersweet);
+}
+
+.lemon-chiffon {
+    background-color: var(--lemon-chiffon-25);
+    border: 2px solid var(--lemon-chiffon);
+}
+
+.verdigris {
+    background-color: var(--verdigris-25);
+    border: 2px solid var(--verdigris);
 }
 
 footer {

@@ -21,11 +21,12 @@
         <nav aria-label="Main menu" class="navbar">
             <ul>
                 <li><a href="index.html">Start</a></li>
-                <li><a href="boxes-flex.html">Boxes Flex</a></li>
-                <li><a href="boxes-grid.html">Boxes Grid</a></li>
-                <li><a href="boxes-positions.html">Boxes Positions</a></li>
+                <li><a href="boxes-flex.html">Flex</a></li>
+                <li><a href="boxes-grid.html">Grid</a></li>
+                <li><a href="boxes-positions.html">Positions</a></li>
                 <li><a href="responsive.html">Responsive design</a></li>
                 <li><a href="/bootstrap.html">Bootstrap</a></li>
+                <li><a href="/form.html">Form</a></li>
             </ul>
         </nav>
     </header>
@@ -207,6 +208,70 @@
 
                 <p><em>Tip:</em> Use a few meaningful breakpoints (e.g., 600/900/1200px) and let as much as possible be
                     responsive without media queries.</p>
+            </section>
+
+            <section aria-labelledby="forms-title" class="card ash-gray">
+                <h2 id="forms-title">HTML Forms — structure & basics</h2>
+                <p>
+                    Build accessible forms with semantic elements. Labels connect to controls; <code>name</code> keys
+                    map to submitted data.
+                </p>
+
+                <h3>Common HTML elements (Forms)</h3>
+                <dl>
+                    <dt><code>&lt;form action method&gt;</code></dt>
+                    <dd><strong>GET</strong> for search/filter (params in URL). <strong>POST</strong> for submissions
+                        (don’t expose data in URL).</dd>
+
+                    <dt><code>&lt;label for&gt;</code> + <code>id</code></dt>
+                    <dd>Associates text and control, improves accessibility and click target.</dd>
+
+                    <dt><code>name</code> attribute</dt>
+                    <dd>The key used in submission (e.g., <code>name="email"</code>).</dd>
+
+                    <dt><code>&lt;input type="…"&gt;</code></dt>
+                    <dd>Common types: <code>text</code>, <code>email</code>, <code>password</code>, <code>number</code>,
+                        <code>tel</code>, <code>url</code>, <code>date</code>, <code>file</code>, <code>checkbox</code>,
+                        <code>radio</code>.
+                    </dd>
+
+                    <dt><code>&lt;textarea&gt;</code></dt>
+                    <dd>Multiline input; pair with a visible label.</dd>
+
+                    <dt><code>&lt;select&gt;</code> / <code>&lt;option&gt;</code></dt>
+                    <dd>Finite choices; use <code>multiple</code> when appropriate.</dd>
+
+                    <dt><code>&lt;fieldset&gt;</code> + <code>&lt;legend&gt;</code></dt>
+                    <dd>Group related inputs (e.g., a radio set) with a descriptive legend.</dd>
+
+                    <dt><code>&lt;button type="submit|reset|button"&gt;</code></dt>
+                    <dd>Be explicit with <code>type</code>; default inside a form is <code>submit</code>.</dd>
+                </dl>
+
+                <h3>HTML5 validation (no JavaScript)</h3>
+                <dl>
+                    <dt><code>required</code>, <code>minlength</code>, <code>maxlength</code></dt>
+                    <dd>Block submit until constraints are met.</dd>
+
+                    <dt><code>type="email|url|tel|number|date"</code></dt>
+                    <dd>Built-in checks and better mobile keyboards; add
+                        <code>min</code>/<code>max</code>/<code>step</code> as needed.
+                    </dd>
+
+                    <dt><code>pattern</code> + <code>title</code></dt>
+                    <dd>Regex constraint plus a human-readable hint (e.g., phone format).</dd>
+                </dl>
+
+                <h3>Accessibility & UX</h3>
+                <ul>
+                    <li>Place labels above fields; don’t replace labels with placeholders.</li>
+                    <li>Use <code>autocomplete</code> (e.g., <code>name</code>, <code>email</code>); keep focus styles
+                        visible.</li>
+                    <li>Link help/error text with <code>aria-describedby</code>; ensure sufficient color contrast.</li>
+                </ul>
+
+                <p class="muted">Validate with W3C (HTML & CSS) and document <strong>0 errors</strong>; justify any
+                    warnings in your README.</p>
             </section>
         </div>
     </main>
